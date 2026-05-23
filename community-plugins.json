@@ -28887,5 +28887,12 @@
     "author": "Andrew Rosenquist",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Build reusable chains of AI operations on your notes. Process, write, and rewrite Markdown files using a local Ollama model, then save your workflows as presets and run them in one click.",
     "repo": "roseygoblin/busy-goblins"
+  },
+  {
+    "id": "x-article-in-obsidian",
+    "name": "X Article in Obsidian",
+    "author": "Icy-Cat",
+    "description": "Preview Markdown notes in an X Article-style sidebar and publish local Markdown files to X Article drafts.",
+    "repo": "Icy-Cat/x-article-in-obsidian"
   }
 ]
